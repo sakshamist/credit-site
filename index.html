@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SureLM gives trusted local people the intelligence and tools to help households understand financial options and navigate access." />
+    <title>SureLM — The human layer for financial access</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="SureLM home">
+          <img src="assets/illustrations/logo.svg" alt="SureLM" />
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+          <a href="#gap">The gap</a>
+          <a href="#model">The model</a>
+          <a href="#product">The product</a>
+          <a href="#ecosystem">Ecosystem</a>
+          <a href="#technology">Technology</a>
+          <a href="#partnership">Partnership</a>
+          <a href="#team">Team</a>
+          <a class="nav-cta" href="#interest" data-interest="Financial institution / partner">Start a conversation</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-grid container">
+          <div class="hero-copy reveal">
+            <p class="eyebrow eyebrow-light">SureLM · Last-mile financial distribution</p>
+            <h1>The human layer for financial access.</h1>
+            <p class="hero-lede">A trusted local person can do more than sell a product. With the right intelligence and tools, that person can help a household understand its options and navigate the path to access.</p>
+            <p class="hero-qualifier">We started with insurance. We are exploring how far one facilitator can go.</p>
+            <div class="hero-actions">
+              <a class="btn btn-accent" href="#interest" data-interest="Financial institution / partner">Partner with SureLM</a>
+              <a class="btn btn-ghost" href="#model">See the model</a>
+            </div>
+            <div class="hero-proof">
+              <span>Technology</span>
+              <span>Distribution</span>
+              <span>Livelihoods</span>
+            </div>
+          </div>
+
+          <div class="hero-stage reveal" data-parallax="0.12">
+            <div class="stage-glow" aria-hidden="true"></div>
+            <svg class="stage-lines" viewBox="0 0 600 520" aria-hidden="true">
+              <path class="draw-line" pathLength="1" d="M300 260 C 200 160, 110 170, 80 110" />
+              <path class="draw-line" pathLength="1" d="M300 260 C 410 150, 490 175, 520 115" />
+              <path class="draw-line" pathLength="1" d="M300 260 C 185 350, 120 365, 90 430" />
+              <path class="draw-line" pathLength="1" d="M300 260 C 420 350, 490 370, 525 435" />
+              <circle class="stage-node" cx="80" cy="110" r="5" />
+              <circle class="stage-node" cx="520" cy="115" r="5" />
+              <circle class="stage-node" cx="90" cy="430" r="5" />
+              <circle class="stage-node" cx="525" cy="435" r="5" />
+            </svg>
+            <img class="stage-art" src="assets/illustrations/hero-facilitator-alpha@2x.png" alt="Illustration of a local facilitator at the centre of a household's financial choices" />
+            <div class="float-chip chip-a"><span>Insurance</span></div>
+            <div class="float-chip chip-b"><span>Savings</span></div>
+            <div class="float-chip chip-c"><span>Credit</span></div>
+            <div class="float-chip chip-d"><span>Banking</span></div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#gap">Scroll to explore <span>↓</span></a>
+      </section>
+
+      <section class="section section-tint" id="gap">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">01 · The gap</p>
+            <h2>Products are available. Access still depends on a person.</h2>
+            <p class="lede">Digital channels have made financial products easier to find. Finding them is not the same as understanding them, choosing well, or completing the process.</p>
+          </div>
+
+          <div class="gap-grid">
+            <article class="card reveal">
+              <p class="tag">Institutions</p>
+              <h3>Reach remains the hard part</h3>
+              <p>Banks, insurers and lenders have products and channels, but every new segment asks for local explanation, trust and follow-through. That work does not scale through an app alone.</p>
+            </article>
+            <div class="bridge-art reveal" data-parallax="0.08">
+              <svg class="bridge-lines" viewBox="0 0 420 300" aria-hidden="true">
+                <path class="draw-line" pathLength="1" d="M20 70 C 140 150, 280 150, 400 70" />
+                <path class="draw-line" pathLength="1" d="M20 230 C 140 150, 280 150, 400 230" />
+                <circle class="stage-node" cx="210" cy="150" r="7" />
+              </svg>
+              <img src="assets/illustrations/missing-bridge-alpha@2x.png" alt="Illustration of the missing bridge between institutions and households" />
+            </div>
+            <article class="card reveal">
+              <p class="tag">Households</p>
+              <h3>Questions do not end at sign-up</h3>
+              <p>Fine print, documents and unfamiliar terms create uncertainty. People need someone who can explain options in their context and stay with them through the process.</p>
+            </article>
+          </div>
+          <p class="section-kicker reveal">The missing layer is a trusted local person with the right support behind them.</p>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="model">
+        <div class="container">
+          <div class="section-head light reveal">
+            <p class="eyebrow eyebrow-light">02 · The model</p>
+            <h2>One facilitator can meet more than one household need.</h2>
+            <p class="lede">Local agents, community workers and entrepreneurs already have relationships. SureLM is designed to extend what one facilitator can understand, explain and support.</p>
+          </div>
+
+          <div class="model-grid">
+            <div class="model-stage reveal" data-parallax="0.1">
+              <svg class="model-lines" viewBox="0 0 700 560" aria-hidden="true">
+                <path class="draw-line" pathLength="1" d="M350 280 C 230 150, 140 165, 90 100" />
+                <path class="draw-line" pathLength="1" d="M350 280 C 470 150, 560 165, 610 100" />
+                <path class="draw-line" pathLength="1" d="M350 280 C 230 410, 140 395, 90 470" />
+                <path class="draw-line" pathLength="1" d="M350 280 C 470 410, 560 395, 610 470" />
+              </svg>
+              <img src="assets/illustrations/facilitator-hub-alpha@2x.png" alt="Diagram with a local facilitator at the centre of insurance, savings, credit and banking" />
+            </div>
+
+            <ol class="journey reveal">
+              <li><span>01</span><div><h3>Understand the household</h3><p>Start with circumstances and priorities, not a product catalogue.</p></div></li>
+              <li><span>02</span><div><h3>Explain what could fit</h3><p>Put terms and trade-offs into language the family can actually use.</p></div></li>
+              <li><span>03</span><div><h3>Guide the process</h3><p>Support paperwork, verification and the steps after an application.</p></div></li>
+              <li><span>04</span><div><h3>Stay with the customer</h3><p>Keep track of follow-ups, renewals and changing needs.</p></div></li>
+              <li><span>05</span><div><h3>Grow into a network</h3><p>Longer term, a strong facilitator can mentor and manage other facilitators.</p></div></li>
+            </ol>
+          </div>
+
+          <div class="model-chips reveal" aria-label="Financial categories">
+            <button type="button" class="model-chip" data-category="Insurance">Insurance</button>
+            <button type="button" class="model-chip" data-category="Savings">Savings</button>
+            <button type="button" class="model-chip" data-category="Credit">Credit</button>
+            <button type="button" class="model-chip" data-category="Banking">Banking</button>
+          </div>
+          <p class="model-note reveal">Coverage is being validated category by category. This is the intended model, not a claim that every financial service is live today.</p>
+        </div>
+      </section>
+
+      <section class="section" id="product">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">03 · The product</p>
+            <h2>What SureLM puts in a facilitator&apos;s hands</h2>
+            <p class="lede">Not a product marketplace and not a consumer app. SureLM is a working layer for the person sitting with the family.</p>
+          </div>
+
+          <div class="product-grid three-col">
+            <article class="card reveal">
+              <span class="icon-mark">01</span>
+              <h3>Understand the material</h3>
+              <p>Institutional product information and policy terms are structured into plain-language guidance a facilitator can use in a real conversation.</p>
+            </article>
+            <article class="card reveal">
+              <span class="icon-mark">02</span>
+              <h3>Know the next step</h3>
+              <p>Structured workflows help a facilitator move from a household question to the right documents, checks and follow-up actions.</p>
+            </article>
+            <article class="card reveal">
+              <span class="icon-mark">03</span>
+              <h3>Reduce the friction</h3>
+              <p>Document support is being developed to extract and check information so applications do not stall on repetitive paperwork.</p>
+              <p class="status-tag">In development</p>
+            </article>
+          </div>
+
+          <div class="pipeline reveal">
+            <div class="pipeline-step"><span>Institutional knowledge</span></div>
+            <div class="pipeline-arrow" aria-hidden="true"><svg viewBox="0 0 120 20"><path class="draw-line" pathLength="1" d="M2 10 H112 M103 3 L112 10 L103 17" /></svg></div>
+            <div class="pipeline-step accent"><span>SureLM</span></div>
+            <div class="pipeline-arrow" aria-hidden="true"><svg viewBox="0 0 120 20"><path class="draw-line" pathLength="1" d="M2 10 H112 M103 3 L112 10 L103 17" /></svg></div>
+            <div class="pipeline-step"><span>Facilitator &amp; family</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="ecosystem">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">04 · The ecosystem</p>
+            <h2>Different roles, one distribution model</h2>
+            <p class="lede">We are building around the people who need the model to work: institutions seeking reach, community networks with trust, facilitators doing the work, and households at the centre.</p>
+          </div>
+
+          <div class="roles-grid">
+            <article class="role-card reveal">
+              <p class="tag">Institutions</p>
+              <h3>Products and distribution goals</h3>
+              <p>Banks, insurers and lenders bring products and a need to reach customers through trusted local networks.</p>
+              <p class="role-meta">Primary commercial conversation</p>
+            </article>
+            <article class="role-card reveal">
+              <p class="tag">Community organisations</p>
+              <h3>Trust and local access</h3>
+              <p>Groups working with women, rural communities and self-help networks can help anchor the model locally and explore livelihood opportunities.</p>
+              <p class="role-meta">Priority ecosystem partnership</p>
+            </article>
+            <article class="role-card reveal">
+              <p class="tag">Facilitators</p>
+              <h3>The human point of contact</h3>
+              <p>Independent agents, community workers and local entrepreneurs use SureLM to widen what they can help with.</p>
+              <p class="role-meta">Primary user</p>
+            </article>
+            <article class="role-card reveal">
+              <p class="tag">Households</p>
+              <h3>Clarity, not another app</h3>
+              <p>Families get someone who can explain options in context and stay with them through unfamiliar processes.</p>
+              <p class="role-meta">Ultimate beneficiary</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="evolution">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">05 · Our evolution</p>
+            <h2>Insurance was the starting point, not the boundary.</h2>
+            <p class="lede">Working on insurance in India showed us that underpenetration was not only about product availability. It was also about expertise, trust and the ability to explain.</p>
+          </div>
+
+          <div class="timeline" id="timeline">
+            <div class="timeline-track" aria-hidden="true"><span class="timeline-fill" id="timelineFill"></span></div>
+            <article class="timeline-item reveal">
+              <span class="number">01</span>
+              <p class="tag">Where we started</p>
+              <h3>Insurance-focused assistance</h3>
+              <p>We built tools to help agents understand products, speak clearly about them and serve their markets better.</p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="number">02</span>
+              <p class="tag">What we learned</p>
+              <h3>The same problem travels</h3>
+              <p>Households face similar confusion across savings, credit and banking. The local facilitator is the constant.</p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="number">03</span>
+              <p class="tag">What we are exploring</p>
+              <h3>Broader financial facilitation</h3>
+              <p>We are validating how one facilitator can support more categories, with community organisations and institutions in the loop.</p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="number">04</span>
+              <p class="tag">Longer-term direction</p>
+              <h3>Locally embedded networks</h3>
+              <p>Over time, capable facilitators could build and manage networks of their own.</p>
+            </article>
+          </div>
+
+          <blockquote class="quote reveal">“What if the same facilitator could distribute multiple financial products instead of being restricted to one institution or category?”</blockquote>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="technology">
+        <div class="container">
+          <div class="section-head light reveal">
+            <p class="eyebrow eyebrow-light">06 · Technology</p>
+            <h2>AI that turns institutional knowledge into usable guidance</h2>
+            <p class="lede">The value is not a chatbot. It is having the right explanation, at the right moment, in the hands of the person sitting with a family.</p>
+          </div>
+
+          <figure class="tech-figure reveal">
+            <img src="assets/illustrations/tech-flow-alpha@2x.png" alt="Flow from institutional policies through SureLM to clearer facilitator and family conversations" />
+            <figcaption>From dense policy material to a conversation a household can follow.</figcaption>
+          </figure>
+
+          <div class="capability-grid">
+            <div class="capability-group reveal">
+              <p class="tag">Core focus</p>
+              <h3>Foundation</h3>
+              <div class="mini-grid">
+                <article class="mini-card"><h4>Product knowledge</h4><p>Structure product terms, eligibility criteria and operational guidelines into usable material.</p></article>
+                <article class="mini-card"><h4>Contextual matching</h4><p>Help a facilitator connect household circumstances with relevant information and options.</p></article>
+                <article class="mini-card"><h4>Local language</h4><p>Make complex terminology understandable in the language of the conversation.</p></article>
+              </div>
+            </div>
+            <div class="capability-group muted reveal">
+              <p class="tag">Roadmap</p>
+              <h3>Platform and integrations</h3>
+              <div class="mini-grid">
+                <article class="mini-card"><h4>Document support</h4><p>Extract and check information from customer documents.</p></article>
+                <article class="mini-card"><h4>Workflow support</h4><p>Manage applications, follow-ups and ongoing relationships.</p></article>
+                <article class="mini-card"><h4>Institutional systems</h4><p>Connect facilitator workflows to institutional rails over time.</p></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="partnership">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">07 · Partnership &amp; deployment</p>
+            <h2>Build distribution with institutions and community networks</h2>
+            <p class="lede">The model is developed in partnership, not imposed. A focused beginning lets us measure what works before widening scope.</p>
+          </div>
+
+          <div class="deploy-grid">
+            <article class="step-card reveal"><span class="number">01</span><h3>Find a focused use case</h3><p>Start with a product and a segment where local explanation genuinely matters.</p></article>
+            <article class="step-card reveal"><span class="number">02</span><h3>Work through existing networks</h3><p>Use community organisations, local entrepreneurs and field teams already present.</p></article>
+            <article class="step-card reveal"><span class="number">03</span><h3>Equip the facilitator</h3><p>Train and support the person who will guide households through the process.</p></article>
+            <article class="step-card reveal"><span class="number">04</span><h3>Measure, then widen</h3><p>Track activation, useful outcomes and facilitator earnings before adding categories or geographies.</p></article>
+          </div>
+
+          <aside class="callout reveal">
+            <p class="tag">Longer-term possibility</p>
+            <h3>Facilitator-led networks</h3>
+            <p>A capable facilitator could eventually recruit, mentor and manage others — growing trusted reach through community leadership instead of a large central sales team.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="team">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">08 · The team</p>
+            <h2>Built by people close to the distribution problem</h2>
+            <p class="lede">The founders bring together the technical and commercial capabilities this model needs.</p>
+          </div>
+
+          <div class="founder-grid">
+            <article class="founder-card reveal">
+              <img src="assets/illustrations/founder-soham-alpha@2x.png" alt="Illustration representing Soham Suryavanshi" />
+              <p class="tag">Founder</p>
+              <h3>Soham Suryavanshi</h3>
+              <p class="roles">AI / ML · Core intelligence</p>
+              <p>Leads technical direction across AI/ML and LLM systems, turning complex institutional knowledge into tools built for last-mile facilitators.</p>
+            </article>
+            <article class="founder-card reveal">
+              <img src="assets/illustrations/founder-saksham-alpha@2x.png" alt="Illustration representing Saksham Tripathi" />
+              <p class="tag">Co-founder</p>
+              <h3>Saksham Tripathi</h3>
+              <p class="roles">Strategy &amp; product · Partnerships</p>
+              <p>Works across strategy, product direction and partnerships, bringing startup and market experience to move ambiguous opportunities into execution.</p>
+            </article>
+          </div>
+
+          <p class="statement reveal">We have started building in India. We want to explore how far this model can go.</p>
+        </div>
+      </section>
+
+      <section class="section interest-section" id="interest">
+        <div class="container interest-grid">
+          <div class="interest-copy reveal">
+            <p class="eyebrow">09 · Get involved</p>
+            <h2>Start a conversation</h2>
+            <p class="lede">Tell us which part of this you want to explore. We will route your note to the right people.</p>
+            <div class="interest-choices" aria-label="Choose your interest">
+              <button type="button" class="choice" data-interest="Financial institution / partner">Institution</button>
+              <button type="button" class="choice" data-interest="Community organization">Community network</button>
+              <button type="button" class="choice" data-interest="Local facilitator / field team">Facilitator</button>
+              <button type="button" class="choice" data-interest="Investor / ecosystem partner">Investor / partner</button>
+            </div>
+            <p class="interest-note">No forms to sign at this stage. Just a clear note about what you want to explore.</p>
+          </div>
+
+          <div class="form-shell reveal">
+            <form class="form" id="interestForm" action="quokka.php" method="POST" novalidate>
+              <div class="hp-field" aria-hidden="true">
+                <label for="website_url">Leave this field empty</label>
+                <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off" value="" />
+              </div>
+
+              <div class="field">
+                <label for="fullname">Your name <span class="required">*</span></label>
+                <input id="fullname" name="fullname" type="text" maxlength="120" autocomplete="name" required />
+                <span class="field-error" id="error-fullname"></span>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="email">Email <span class="required">*</span></label>
+                  <input id="email" name="email" type="email" maxlength="254" autocomplete="email" required />
+                  <span class="field-error" id="error-email"></span>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel" />
+                  <span class="field-error" id="error-phone"></span>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="organization">Organization</label>
+                  <input id="organization" name="organization" type="text" maxlength="120" autocomplete="organization" />
+                  <span class="field-error" id="error-organization"></span>
+                </div>
+                <div class="field">
+                  <label for="interest_type">I&apos;m reaching out as <span class="required">*</span></label>
+                  <select id="interest_type" name="interest_type" required>
+                    <option value="">Choose one</option>
+                    <option value="Financial institution / partner">Financial institution / partner</option>
+                    <option value="Local facilitator / field team">Local facilitator / field team</option>
+                    <option value="Community organization">Community organization</option>
+                    <option value="Investor / ecosystem partner">Investor / ecosystem partner</option>
+                    <option value="General enquiry">General enquiry</option>
+                  </select>
+                  <span class="field-error" id="error-interest_type"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="linkedin">LinkedIn / website</label>
+                <input id="linkedin" name="linkedin" type="url" maxlength="500" placeholder="https://..." />
+                <span class="field-error" id="error-linkedin"></span>
+              </div>
+
+              <div class="field">
+                <label for="message">What would you like to explore? <span class="required">*</span></label>
+                <textarea id="message" name="message" rows="5" maxlength="5000" required></textarea>
+                <span class="char-count" id="count-message">0 characters</span>
+                <span class="field-error" id="error-message"></span>
+              </div>
+
+              <div class="submit-row">
+                <button class="btn btn-accent submit-button" id="submitButton" type="submit">Send note</button>
+                <span class="form-error" id="formError"></span>
+              </div>
+            </form>
+
+            <div class="success-panel" id="formSuccess" hidden>
+              <h3>Thanks — we&apos;ve got your note.</h3>
+              <p>We will review it and get back to you over email.</p>
+              <button class="btn btn-outline" id="resetForm" type="button">Send another note</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <img src="assets/illustrations/logo-light.svg" alt="SureLM" />
+        <span>© SureLM · Soham Suryavanshi &amp; Saksham Tripathi</span>
+        <a href="https://surelm.com" rel="noopener">surelm.com</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="js/site.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/form.js"></script>
+  </body>
+</html>
